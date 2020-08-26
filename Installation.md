@@ -14,4 +14,4 @@ Copy or move all 3 jar files into your servers plugin folder.
 
 Restart your server and wait for it to boot up. 
 
-## DONE!
+### DONE!
