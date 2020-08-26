@@ -3,7 +3,7 @@
 **Note: This plugin requires a resource pack! Example pack: ResourcePack**
 
 **BEGINNER**
-*     Installation
+*     [Installation](https://github.com/relavis/VehiclesPlus/wiki/Installation)
 *     Commands
 *     Creating new vehicles
 *     Config settings
