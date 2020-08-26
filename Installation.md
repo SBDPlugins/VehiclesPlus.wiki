@@ -12,5 +12,4 @@ Head to the [ProtocolLib Spigot](https://www.spigotmc.org/resources/protocollib.
 Copy or move all 3 jar files into your servers plugin folder.
 ### Step 5
 
-Restart your server and wait for it to boot up.
-DONE!
+Restart your server and wait for it to boot up. DONE!
