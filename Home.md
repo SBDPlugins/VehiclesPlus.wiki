@@ -4,7 +4,7 @@
 
 **BEGINNER**
 * [Installation](https://github.com/relavis/VehiclesPlus/wiki/Installation)
-* Commands
+* [Commands](https://github.com/relavis/VehiclesPlus/wiki/Commands)
 * Creating new vehicles
 * Config settings
 * Sound settings
