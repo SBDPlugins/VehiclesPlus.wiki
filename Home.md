@@ -3,15 +3,15 @@
 **Note: This plugin requires a resource pack! Example pack: ResourcePack**
 
 **BEGINNER**
-*     [Installation](https://github.com/relavis/VehiclesPlus/wiki/Installation)
-*     Commands
-*     Creating new vehicles
-*     Config settings
-*     Sound settings
-*     Create rims
-*     Create fuels
-*     Spawning vehicle parts
-*     Custom locale files
+* [Installation](https://github.com/relavis/VehiclesPlus/wiki/Installation)
+* Commands
+* Creating new vehicles
+* Config settings
+* Sound settings
+* Create rims
+* Create fuels
+* Spawning vehicle parts
+* Custom locale files
 
 **ADVANCED**
 *     [API] Creating custom vehicle types
