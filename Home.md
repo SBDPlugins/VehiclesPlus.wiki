@@ -14,7 +14,7 @@
 * Custom locale files
 
 **ADVANCED**
-* [API] Creating custom vehicle types
+* [[API] Creating custom vehicle types](https://github.com/relavis/VehiclesPlus/wiki/%5BAPI%5D-Creating-custom-vehicle-types)
 * [[API] Creating custom vehicle parts](https://github.com/relavis/VehiclesPlus/wiki/%5BAPI%5D-Creating-custom-vehicle-parts)
 * [[API] Adding functionality to seats](https://github.com/relavis/VehiclesPlus/wiki/%5BAPI%5D-Adding-functionality-to-seats)
 * [[API] Documentation](https://relavis.github.io/VehiclesPlus/)
