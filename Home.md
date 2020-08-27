@@ -6,7 +6,7 @@
 * [Installation](https://github.com/relavis/VehiclesPlus/wiki/Installation)
 * [Commands](https://github.com/relavis/VehiclesPlus/wiki/Commands)
 * Creating new vehicles
-* Config settings
+* [Config settings](https://github.com/relavis/VehiclesPlus/wiki/Config-settings)
 * Sound settings
 * Create rims
 * Create fuels
