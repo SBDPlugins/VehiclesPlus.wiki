@@ -5,12 +5,12 @@
 **BEGINNER**
 * [Installation](https://github.com/relavis/VehiclesPlus/wiki/Installation)
 * [Commands](https://github.com/relavis/VehiclesPlus/wiki/Commands)
-* Creating new vehicles
+* [Creating new vehicles](https://github.com/relavis/VehiclesPlus/wiki/Creating-new-vehicles)
 * [Config settings](https://github.com/relavis/VehiclesPlus/wiki/Config-settings)
-* Sound settings
-* Create rims
-* Create fuels
-* Spawning vehicle parts
+* [Sound settings](https://github.com/relavis/VehiclesPlus/wiki/Sound-settings)
+* [Create rims](https://github.com/relavis/VehiclesPlus/wiki/Create-rims)
+* [Create fuels](https://github.com/relavis/VehiclesPlus/wiki/Create-fuels)
+* [Spawning vehicle parts](https://github.com/relavis/VehiclesPlus/wiki/Spawning-vehicle-parts)
 * [Custom locale files](https://github.com/relavis/VehiclesPlus/wiki/Custom-language)
 
 **ADVANCED**
