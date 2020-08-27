@@ -1,6 +1,6 @@
 **VehiclesPlus is a plugin used to add custom vehicles to your server! It requires ProtocolLib and Vault but it is easy to use.**
 
-**Note: This plugin requires a resource pack! Example pack: ResourcePack**
+**Note: This plugin requires a resource pack! Access the example packs [here](https://github.com/relavis/VehiclesPlus/tree/master/Resource%20Packs).**
 
 **BEGINNER**
 * [Installation](https://github.com/relavis/VehiclesPlus/wiki/Installation)
