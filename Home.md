@@ -17,4 +17,4 @@
 * [API] Creating custom vehicle types
 * [API] Creating custom vehicle parts
 * [API] Adding functionality to seats
-* [API] Documentation
+* [[API] Documentation](https://relavis.github.io/VehiclesPlus/)
