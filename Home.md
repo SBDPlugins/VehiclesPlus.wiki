@@ -11,7 +11,7 @@
 * Create rims
 * Create fuels
 * Spawning vehicle parts
-* Custom locale files
+* [Custom locale files](https://github.com/relavis/VehiclesPlus/wiki/Custom-language)
 
 **ADVANCED**
 * [[API] Creating custom vehicle types](https://github.com/relavis/VehiclesPlus/wiki/%5BAPI%5D-Creating-custom-vehicle-types)
