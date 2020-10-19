@@ -13,7 +13,7 @@
 **Information:** Open your vehicle garage
 
 **Command:** /v forceshop  
-**Permission:** vp.admin.forceshop.vehicles 
+**Permission:** vp.admin.forceshop.vehicles  
 **Information:** Force the vehicles shop for a player
 
 **Command:** /v shop  
