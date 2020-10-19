@@ -12,6 +12,10 @@
 **Permission:** vp.garage  
 **Information:** Open your vehicle garage
 
+**Command:** /v forceshop  
+**Permission:** vp.admin.forceshop.vehicles
+**Information:** Force the vehicles shop for a player
+
 **Command:** /v shop  
 **Permission:** vp.shop  
 **Information:** Open the vehicle shop
@@ -31,7 +35,7 @@
 **Information:** Buy a filled jerrycan
 
 **Command:** /fuel forceshop  
-**Permission:** vp.admin.forceshop  
+**Permission:** vp.admin.forceshop.fuel  
 **Information:** Force the fuel shop for a player
 
 **Command:** /fuel shop  
