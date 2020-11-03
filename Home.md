@@ -2,16 +2,18 @@
 
 **Note: This plugin requires a resource pack! Access the example packs [here](https://github.com/relavis/VehiclesPlus/tree/master/Resource%20Packs).**
 
-**BEGINNER**
+**Getting Started**
 * [Installation](https://github.com/relavis/VehiclesPlus/wiki/Installation)
 * [Commands](https://github.com/relavis/VehiclesPlus/wiki/Commands)
-* [Creating new vehicles](https://github.com/relavis/VehiclesPlus/wiki/Creating-new-vehicles)
 * [Config settings](https://github.com/relavis/VehiclesPlus/wiki/Config-settings)
 * [Sound settings](https://github.com/relavis/VehiclesPlus/wiki/Sound-settings)
+* [Custom locale files](https://github.com/relavis/VehiclesPlus/wiki/Custom-language)
+
+**Custom Vehicles**
+* [Creating new vehicles](https://github.com/relavis/VehiclesPlus/wiki/Creating-new-vehicles)
 * [Create rims](https://github.com/relavis/VehiclesPlus/wiki/Create-rims)
 * [Create fuels](https://github.com/relavis/VehiclesPlus/wiki/Create-fuels)
 * [Spawning vehicle parts](https://github.com/relavis/VehiclesPlus/wiki/Spawning-vehicle-parts)
-* [Custom locale files](https://github.com/relavis/VehiclesPlus/wiki/Custom-language)
 
 **API**
 * [[API] Creating custom vehicle types](https://github.com/relavis/VehiclesPlus/wiki/%5BAPI%5D-Creating-custom-vehicle-types)
